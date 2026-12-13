@@ -1,18 +1,17 @@
-# ❤️Semiconductor Design Environment
-* 반도체 개발에 필요한 환경과 자동화를 연구하는 프로젝트
+# Hi, I'm Sujeong Joo 🧑‍🚀
 
-## 💎Table of Contents
-* 0_DOCS
-* 1_LINUX
-* 2_TCL
-* 3_MAKEFILE
+**Studying Semiconductor Design**
 
+📘Edu
+@Gachon.Univ Semiconductor Design
 
-Hi Welcome, i'm Sujeong Joo👋
+## 🌌 About me
+**Incoming Semiconductor Design Engineer** @ **Skychips** 🚀
 
-💎about me 
-https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white
-🪐 Tools 
-
-🌌 stacks
-python java c
+## 🦾 Skills & Tools
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![Vivado](https://img.shields.io/badge/Vivado-E01F27?style=flat&logo=amd&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat&logo=visualstudio&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
